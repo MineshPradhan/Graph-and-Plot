@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Visualization Chart Guide - Visual Edition</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .chart-card {
+            transition: all 0.3s ease;
+        }
+        .chart-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+        /* Custom class for the SVG visual container */
+        .visual-box {
+            height: 120px;
+            background-color: #eef2ff; /* Light indigo background */
+            border: 1px solid #c7d2fe;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-indigo-700 shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold text-white tracking-tight">
+                Data Visualization Guide - Visual Edition
+            </h1>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#foundational" class="text-white hover:text-indigo-200 transition duration-150 font-medium">Foundational</a>
+                <a href="#trends" class="text-white hover:text-indigo-200 transition duration-150 font-medium">Trends</a>
+                <a href="#comparison" class="text-white hover:text-indigo-200 transition duration-150 font-medium">Comparison</a>
+                <a href="#relationships" class="text-white hover:text-indigo-200 transition duration-150 font-medium">Relationships</a>
+                <a href="#geographic" class="text-white hover:text-indigo-200 transition duration-150 font-medium">Geographic</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <!-- Introduction Section -->
+        <section class="mb-16 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-900 mb-4">The Power of Visual Communication</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                This interactive guide now includes **visual representations** of each chart's structure using SVG, alongside its purpose, visual logic, and best use cases.
+            </p>
+        </section>
+
+        <!-- Foundational Charts Section -->
+        <section id="foundational" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 6m3-6h8m-11 5h11M4 13h10m-10 4h7m-7 5h4"></path></svg>
+                Foundational Charts
+            </h2>
+            <div id="foundational-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chart cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Trends Over Time Charts Section -->
+        <section id="trends" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                Trends Over Time
+            </h2>
+            <div id="trends-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chart cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Comparison Charts Section -->
+        <section id="comparison" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Comparing Values
+            </h2>
+            <div id="comparison-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chart cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Relationships & Correlations Section -->
+        <section id="relationships" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6z"></path></svg>
+                Relationships & Correlations
+            </h2>
+            <div id="relationships-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chart cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Geographic Insights Section -->
+        <section id="geographic" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                Geographic Insights
+            </h2>
+            <div id="geographic-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Chart cards will be generated here -->
+            </div>
+        </section>
+
+        <!-- Best Practices Section (Unchanged) -->
+        <section id="practices" class="mb-16">
+            <h2 class="text-3xl font-bold text-indigo-700 border-b-4 border-indigo-200 pb-2 mb-8 flex items-center">
+                <svg class="w-8 h-8 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.001 12.001 0 003 12c0 2.404.974 4.708 2.5 6.471l-.105.105.105-.105z"></path></svg>
+                Best Practices & Mistakes
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Good Practices</h3>
+                    <ul class="space-y-2 text-gray-600 list-disc list-inside">
+                        <li>**Know Your Goal:** Are you comparing, trending, or relating?</li>
+                        <li>**Prioritize Clarity:** Design with intention, not decoration (avoid 3D effects).</li>
+                        <li>**Understand Your Data:** Look at size, structure, and distribution.</li>
+                        <li>**Visual Best Practices:** Use consistent colors and intuitive labels.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-red-500">
+                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Common Mistakes</h3>
+                    <ul class="space-y-2 text-gray-600 list-disc list-inside">
+                        <li>**Wrong Chart for Data Type:** Using Pie Charts for too many categories.</li>
+                        <li>**Overcomplicating:** Using complex charts when a simple Bar or Line chart works.</li>
+                        <li>**Ignoring Audience Needs:** Using highly technical visuals for general audiences.</li>
+                        <li>**Poor Color Choices:** Lack of contrast or colors not aligning with meaning.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 mt-12 py-6 text-center text-gray-500 text-sm border-t border-gray-200">
+        &copy; 2025 Data Visualization Guide. All insights based on the provided lecture material.
+    </footer>
+
+    <script>
+        // --- SVG Visual Representations ---
+        const SVG_STYLES = "fill: none; stroke: #4f46e5; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round;";
+        const FILL_COLOR = "#818cf840"; // Light purple fill
+
+        const CHART_SVGS = {
+            'bar-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <rect x="10" y="75" width="20" height="20" fill="#4f46e5" rx="2" ry="2"/>
+                    <rect x="40" y="55" width="20" height="40" fill="#4f46e5" rx="2" ry="2"/>
+                    <rect x="70" y="25" width="20" height="70" fill="#4f46e5" rx="2" ry="2"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'pie-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="2"/>
+                    <path d="M50 50 L 50 10 A 40 40 0 0 1 85 40 Z" fill="#4f46e5"/>
+                    <path d="M50 50 L 85 40 A 40 40 0 0 1 50 90 Z" fill="#818cf8"/>
+                </svg>
+            `,
+            'donut-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#4f46e5" stroke-width="10"/>
+                    <path d="M50 5 L 50 5 A 40 40 0 0 1 80 20" style="fill:none; stroke:#4f46e5; stroke-width:10;"/>
+                    <circle cx="50" cy="50" r="25" fill="#eef2ff"/>
+                </svg>
+            `,
+            'histogram': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <rect x="10" y="65" width="20" height="30" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="30" y="35" width="20" height="60" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="50" y="20" width="20" height="75" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="70" y="50" width="20" height="45" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="1"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'kpi-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <text x="50" y="45" font-size="28" font-weight="bold" text-anchor="middle" fill="#1e293b">92%</text>
+                    <text x="50" y="70" font-size="12" text-anchor="middle" fill="#475569">Target Met</text>
+                    <polygon points="55,80 45,80 50,75" fill="#10b981"/>
+                    <text x="50" y="90" font-size="10" text-anchor="middle" fill="#10b981">2.1% ↑</text>
+                </svg>
+            `,
+            'line-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <polyline points="10,80 30,50 50,60 70,30 90,40" style="${SVG_STYLES} fill: none;"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                    <line x1="5" y1="5" x2="5" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'area-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <polygon points="10,95 30,50 50,60 70,30 90,40 90,95 10,95" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="2"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'candlestick-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <!-- Bearish Red -->
+                    <line x1="30" y1="20" x2="30" y2="80" stroke="#ef4444" stroke-width="2"/>
+                    <rect x="20" y="40" width="20" height="30" fill="#ef4444" rx="2" ry="2"/>
+                    <!-- Bullish Green -->
+                    <line x1="70" y1="30" x2="70" y2="90" stroke="#10b981" stroke-width="2"/>
+                    <rect x="60" y="40" width="20" height="50" fill="#10b981" rx="2" ry="2"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'sparkline': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" style="padding: 10px;">
+                    <polyline points="10,80 30,50 50,60 70,30 90,40" style="${SVG_STYLES} fill: none; stroke: #10b981; stroke-width: 4;"/>
+                    <circle cx="90" cy="40" r="5" fill="#10b981"/>
+                </svg>
+            `,
+            'stacked-bar-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <rect x="15" y="65" width="20" height="30" fill="#4f46e5" rx="2" ry="2"/>
+                    <rect x="15" y="35" width="20" height="30" fill="#818cf8" rx="2" ry="2"/>
+                    <rect x="55" y="40" width="20" height="55" fill="#4f46e5" rx="2" ry="2"/>
+                    <rect x="55" y="25" width="20" height="15" fill="#818cf8" rx="2" ry="2"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'treemap-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <rect x="5" y="5" width="90" height="90" fill="none" stroke="#4f46e5" stroke-width="2"/>
+                    <rect x="5" y="5" width="50" height="50" fill="${FILL_COLOR}" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="55" y="5" width="40" height="30" fill="#818cf8" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="5" y="55" width="30" height="40" fill="#a5b4fc" stroke="#4f46e5" stroke-width="1"/>
+                    <rect x="35" y="55" width="60" height="40" fill="#c7d2fe" stroke="#4f46e5" stroke-width="1"/>
+                </svg>
+            `,
+            'pareto-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <!-- Bars -->
+                    <rect x="10" y="25" width="15" height="70" fill="#4f46e5" rx="1" ry="1"/>
+                    <rect x="28" y="45" width="15" height="50" fill="#4f46e5" rx="1" ry="1"/>
+                    <rect x="46" y="65" width="15" height="30" fill="#4f46e5" rx="1" ry="1"/>
+                    <rect x="64" y="80" width="15" height="15" fill="#4f46e5" rx="1" ry="1"/>
+                    <!-- Cumulative Line -->
+                    <polyline points="18,30 36,15 54,8 72,5 90,5" style="fill: none; stroke: #ef4444; stroke-width: 2;"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'funnel-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <polygon points="10,10 90,10 70,40 30,40" fill="#4f46e5" opacity="0.8"/>
+                    <polygon points="30,40 70,40 60,65 40,65" fill="#818cf8" opacity="0.8"/>
+                    <polygon points="40,65 60,65 55,90 45,90" fill="#a5b4fc" opacity="0.8"/>
+                </svg>
+            `,
+            'waterfall-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <rect x="10" y="60" width="15" height="35" fill="#4f46e5" rx="1" ry="1"/>
+                    <rect x="30" y="50" width="15" height="20" fill="#10b981" rx="1" ry="1"/>
+                    <rect x="50" y="40" width="15" height="10" fill="#ef4444" rx="1" ry="1"/>
+                    <rect x="70" y="20" width="15" height="75" fill="#4f46e5" rx="1" ry="1"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                    <line x1="25" y1="60" x2="30" y2="60" style="${SVG_STYLES} stroke: #6b7280; stroke-width: 1;"/>
+                    <line x1="45" y1="50" x2="50" y2="50" style="${SVG_STYLES} stroke: #6b7280; stroke-width: 1;"/>
+                </svg>
+            `,
+            'scatter-plot': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <circle cx="15" cy="80" r="3" fill="#4f46e5"/>
+                    <circle cx="30" cy="65" r="3" fill="#4f46e5"/>
+                    <circle cx="45" cy="50" r="3" fill="#4f46e5"/>
+                    <circle cx="60" cy="35" r="3" fill="#4f46e5"/>
+                    <circle cx="75" cy="20" r="3" fill="#4f46e5"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                    <line x1="5" y1="5" x2="5" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'bubble-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <circle cx="20" cy="80" r="5" fill="#4f46e5" opacity="0.6"/>
+                    <circle cx="45" cy="45" r="10" fill="#4f46e5" opacity="0.6"/>
+                    <circle cx="80" cy="20" r="15" fill="#4f46e5" opacity="0.6"/>
+                    <line x1="5" y1="95" x2="95" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                    <line x1="5" y1="5" x2="5" y2="95" style="${SVG_STYLES.replace('stroke-width: 3', 'stroke-width: 2')} stroke: #94a3b8;"/>
+                </svg>
+            `,
+            'radar-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <polygon points="50,10 85,35 75,75 25,75 15,35" style="fill:${FILL_COLOR}; stroke:#4f46e5; stroke-width:2;"/>
+                    <line x1="50" y1="10" x2="50" y2="90" style="${SVG_STYLES} stroke: #94a3b8; stroke-width: 1;"/>
+                    <line x1="85" y1="35" x2="15" y2="75" style="${SVG_STYLES} stroke: #94a3b8; stroke-width: 1;"/>
+                    <line x1="15" y1="35" x2="85" y2="75" style="${SVG_STYLES} stroke: #94a3b8; stroke-width: 1;"/>
+                </svg>
+            `,
+            'sankey-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <rect x="5" y="10" width="10" height="30" fill="#4f46e5"/>
+                    <rect x="5" y="50" width="10" height="40" fill="#818cf8"/>
+                    <rect x="85" y="15" width="10" height="20" fill="#4f46e5"/>
+                    <rect x="85" y="55" width="10" height="30" fill="#818cf8"/>
+                    <path d="M15 25 C 40 25, 60 20, 85 25" style="fill:none; stroke:#4f46e5; stroke-width:10; opacity:0.7;"/>
+                    <path d="M15 65 C 40 65, 60 60, 85 70" style="fill:none; stroke:#818cf8; stroke-width:15; opacity:0.7;"/>
+                </svg>
+            `,
+            'geo-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <path d="M 20 50 C 15 40, 25 30, 40 35 L 55 40 L 70 25 C 75 20, 85 20, 80 40 L 75 55 L 60 70 L 40 65 Z" fill="#4f46e5" opacity="0.8"/>
+                    <path d="M 40 65 L 60 70 L 50 85 C 45 90, 35 90, 30 80 Z" fill="#818cf8" opacity="0.8"/>
+                    <rect x="10" y="85" width="15" height="5" fill="#4f46e5"/>
+                    <rect x="30" y="85" width="15" height="5" fill="#818cf8"/>
+                </svg>
+            `,
+            'geographic-bubble-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100">
+                    <!-- Simplified World Map Outline -->
+                    <path d="M15 40 L35 30 L60 20 L80 30 L65 50 L40 60 L20 55 Z" fill="#eef2ff" stroke="#94a3b8" stroke-width="1"/>
+                    <!-- Bubbles -->
+                    <circle cx="50" cy="30" r="10" fill="#ef4444" opacity="0.7"/>
+                    <circle cx="25" cy="55" r="5" fill="#10b981" opacity="0.7"/>
+                    <circle cx="75" cy="50" r="7" fill="#f59e0b" opacity="0.7"/>
+                </svg>
+            `,
+            'heatmap-chart': `
+                <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <!-- X-axis labels (simplified) -->
+                    <text x="20" y="95" font-size="8" text-anchor="middle" fill="#475569">M</text>
+                    <text x="80" y="95" font-size="8" text-anchor="middle" fill="#475569">F</text>
+                    <!-- Heatmap Grid -->
+                    <rect x="10" y="10" width="80" height="80" fill="none" stroke="#94a3b8" stroke-width="1"/>
+                    <!-- Intense Red/High Value -->
+                    <rect x="50" y="10" width="40" height="40" fill="#ef4444" opacity="0.9"/>
+                    <!-- Mid Blue/Medium Value -->
+                    <rect x="10" y="10" width="40" height="40" fill="#3b82f6" opacity="0.6"/>
+                    <!-- Low Value -->
+                    <rect x="10" y="50" width="80" height="40" fill="#3b82f6" opacity="0.3"/>
+                </svg>
+            `,
+        };
+
+        // Data structure updated to include the SVG key
+        const chartData = [
+            // Foundational Charts
+            {
+                id: 'bar-chart', category: 'foundational', title: 'Bar Chart (Horizontal/Column)',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10m-4-6h.01M16 13V7m0 6l4 4M4 17h16m-4-4v4"></path></svg>',
+                purpose: 'Comparing values of different categories, showing distribution, or displaying rankings.',
+                visual: 'Uses rectangular bars/columns. The **length** of each bar is **proportional** to its value.',
+                usage: 'Comparing Regional Sales, Ranking Products.'
+            },
+            {
+                id: 'pie-chart', category: 'foundational', title: 'Pie Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.945 13A9.001 9.001 0 0011 3.055M11 13v9.945A9.001 9.001 0 0020.945 13"></path></svg>',
+                purpose: 'Showing proportional representation (part-to-whole) for limited categories (ideally 6 or fewer).',
+                visual: 'A circle divided into colored **slices**, where each slice size represents a percentage of the whole.',
+                usage: 'Market share, Composition of an investment portfolio.'
+            },
+            {
+                id: 'donut-chart', category: 'foundational', title: 'Donut Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>',
+                purpose: 'A versatile variation of the pie chart, better for visualizing multiple data series due to the central hole.',
+                visual: 'A circular shape with a **hole in the center**. The arc length of each segment represents the value.',
+                usage: 'Comparing different data series (e.g., Year-over-Year proportions).'
+            },
+            {
+                id: 'histogram', category: 'foundational', title: 'Histogram',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l2 2 4-4M18 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2z"></path></svg>',
+                purpose: 'Visualizing the spread and distribution of a **single, continuous dataset**.',
+                visual: 'Bars representing a **range of data (bins)**. The height shows the frequency of values falling in that range. Bars touch each other.',
+                usage: 'Showing population age distribution, Test score frequency.'
+            },
+            {
+                id: 'kpi-chart', category: 'foundational', title: 'KPI Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l-2 2h-4l6-6 6 6-4-4v10a2 2 0 01-2 2H9z"></path></svg>',
+                purpose: 'Focused, high-impact visuals that show performance against a key goal for quick checks.',
+                visual: 'Typically displays a **single large number** (the metric) and a smaller number showing **change** (e.g., YoY increase) with color-coded direction (up/down arrow).',
+                usage: 'Dashboard metrics: Revenue Growth, Average Customer Rating, System Uptime.'
+            },
+
+            // Trends Over Time Charts
+            {
+                id: 'line-chart', category: 'trends', title: 'Line Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>',
+                purpose: 'Illuminating trends, patterns, and variable changes **over time** (X-axis is time).',
+                visual: 'Distinct data points connected by **straight lines**. Ideal for tracking progression.',
+                usage: 'Tracking population growth, stock market trends, or monthly website traffic.'
+            },
+            {
+                id: 'area-chart', category: 'trends', title: 'Area Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.666 0-2.833 0-4 0m-4 0s-4 0-4 4v4s0 4 4 4h12s4 0 4-4v-4s0-4-4-4h-4"></path></svg>',
+                purpose: 'Emphasizing the **magnitude of change** and cumulative values over time.',
+                visual: 'A line chart where the **area beneath the line is filled**. Multiple series are stacked to show cumulative values.',
+                usage: 'Visualizing how monthly revenue accumulates over a year.'
+            },
+            {
+                id: 'candlestick-chart', category: 'trends', title: 'Candlestick Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l-2 2h-4l6-6 6 6-4-4v10a2 2 0 01-2 2H9z"></path></svg>',
+                purpose: 'Visualizing price movements of securities over time for technical financial analysis.',
+                visual: 'Each **candlestick** has a thick body (open/close prices) and thin lines (highest/lowest reaches). Green for bullish, red for bearish.',
+                usage: 'Stock and currency price pattern analysis.'
+            },
+            {
+                id: 'sparkline', category: 'trends', title: 'Sparkline',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v-4m4 0V8m4 4V4m4 8v-4m4 0V8"></path></svg>',
+                purpose: 'Show trends in a **compact space** (e.g., dashboards, tables, KPI tiles) without axes or labels.',
+                visual: 'A very small, simple line chart embedded directly next to a key metric.',
+                usage: 'Showing "Trending upward" status alongside a Revenue KPI.'
+            },
+
+            // Comparison Charts
+            {
+                id: 'stacked-bar-chart', category: 'comparison', title: 'Stacked Bar Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10m-4-6h.01M16 13V7m0 6l4 4M4 17h16m-4-4v4"></path></svg>',
+                purpose: 'Breaks down and compares parts of a whole **across categories**.',
+                visual: 'Each bar represents a **total**, segmented into colored sections showing individual components.',
+                usage: 'Comparing Sales by Shipping Mode across different segments (Consumer, Corporate, etc.).'
+            },
+            {
+                id: 'treemap-chart', category: 'comparison', title: 'Treemap Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M3 14h18m-9-4v8"></path></svg>',
+                purpose: 'Visualizing **hierarchical data** and part-to-whole relationships across multiple levels of categorization.',
+                visual: 'Nested **rectangles** where the size is proportional to the value of its category. Color often represents the top-level category.',
+                usage: 'Comparing file sizes in a directory structure, or regional sales broken down by product line.'
+            },
+            {
+                id: 'pareto-chart', category: 'comparison', title: 'Pareto Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>',
+                purpose: 'Following the **80/20 principle**: identifying the key contributing factors that result in the largest impact.',
+                visual: 'Combines a **bar chart** (individual values in descending order) and a **line graph** (cumulative percentage total).',
+                usage: 'Identifying the 20% of product defects causing 80% of problems.'
+            },
+            {
+                id: 'funnel-chart', category: 'comparison', title: 'Funnel Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>',
+                purpose: 'Showing the **progression or reduction** of data across sequential stages.',
+                visual: 'Shaped like a **funnel**, with the largest section at the top and progressively smaller sections below, representing volume loss at each stage.',
+                usage: 'Visualizing a Sales Funnel (Leads > Prospects > Conversion).'
+            },
+            {
+                id: 'waterfall-chart', category: 'comparison', title: 'Waterfall Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path></svg>',
+                purpose: 'Explaining how an **initial value** is affected by a series of intermediate positive and negative contributions to reach a final total.',
+                visual: 'Bars **float** based on the previous segment. Green bars for positive, red for negative, and final bars often span from the axis.',
+                usage: 'Analyzing profit and loss statements, or monthly cash flow changes.'
+            },
+
+            // Relationships & Correlations Charts
+            {
+                id: 'scatter-plot', category: 'relationships', title: 'Scatter Plot',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>',
+                purpose: 'Exploring **relationships and patterns** (correlation) between two continuous variables (X and Y).',
+                visual: 'Individual **dots** are plotted on a 2D plane. The concentration/direction of dots indicates the type of correlation (positive, negative, or none).',
+                usage: 'Finding the link between marketing spend and conversions.'
+            },
+            {
+                id: 'bubble-chart', category: 'relationships', title: 'Bubble Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>',
+                purpose: 'Looking at relationships between **three numeric variables** (X, Y, and Size) to spot multi-dimensional trends and outliers.',
+                visual: 'A variation of a scatter plot where the **size of the dot** (bubble) represents the third variable.',
+                usage: 'Plotting sales (X), profit (Y), and market size (Size).'
+            },
+            {
+                id: 'radar-chart', category: 'relationships', title: 'Radar Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>',
+                purpose: 'Comparing **multiple variables** (dimensions) in a compact, easy-to-read format for pattern recognition.',
+                visual: 'Visualizes data in a **two-dimensional polygon** with axes radiating from the center. Values are plotted on these axes and connected to form a shape.',
+                usage: 'Comparing product feature scores, or skill assessment profiles.'
+            },
+            {
+                id: 'sankey-chart', category: 'relationships', title: 'Sankey Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>',
+                purpose: 'Illustrating the **flow of values** from one set of categories (nodes) to another.',
+                visual: 'Connects items (nodes) using colored lines or arrows (links). The **width of the arrow** is proportional to the quantity or flow rate.',
+                usage: 'Showing user navigation paths on a website, or energy flow through a system.'
+            },
+
+            // Geographic Insights Charts
+            {
+                id: 'geo-chart', category: 'geographic', title: 'Geo Chart (Choropleth)',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>',
+                purpose: 'Mapping values across predefined geographic areas (countries, states) to compare regional performance.',
+                visual: 'A map where regions are colored using a **consistent color scale** to represent the magnitude of the value (e.g., darker color = higher value).',
+                usage: 'Sales performance by state, population density by country.'
+            },
+            {
+                id: 'geographic-bubble-chart', category: 'geographic', title: 'Geographic Bubble Chart',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 20.25c3.55 0 6.45-2.9 6.45-6.45S15.55 7.35 12 7.35 5.55 10.25 5.55 13.8c0 3.55 2.9 6.45 6.45 6.45z"></path></svg>',
+                purpose: 'Show both geographic location and the **magnitude** of a value in a single visualization.',
+                visual: 'Bubbles of varying **proportional sizes** are placed at specific geographic locations on a map.',
+                usage: 'Visualizing the volume of store locations or incident reports by city.'
+            },
+            {
+                id: 'heatmap-chart', category: 'geographic', title: 'Heatmap Chart (Matrix)',
+                icon: '<svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>',
+                purpose: 'Using a color-coded matrix to represent values across **two variables** (or time periods) for easy pattern recognition.',
+                visual: 'A matrix of cells where the **color intensity** of each cell is proportional to the value it holds.',
+                usage: 'Showing user engagement (time of day vs. day of week), or correlations between multiple data fields.'
+            },
+        ];
+
+        // Function to create an individual chart card
+        function createChartCard(chart) {
+            // Get the corresponding SVG from the lookup object
+            const visualSvg = CHART_SVGS[chart.id] || '<p class="text-gray-500">Visual unavailable.</p>';
+
+            return `
+                <div id="${chart.id}" class="chart-card bg-white p-6 rounded-xl shadow-lg flex flex-col hover:border-indigo-500 border border-gray-100">
+                    
+                    <!-- Title and Icon -->
+                    <div class="flex items-center mb-4">
+                        ${chart.icon}
+                        <h3 class="text-xl font-bold text-gray-900 ml-3">${chart.title}</h3>
+                    </div>
+
+                    <!-- Visual Representation Box -->
+                    <div class="visual-box rounded-lg mb-4">
+                        ${visualSvg}
+                    </div>
+                    
+                    <!-- Content Details -->
+                    <div class="space-y-3 text-sm flex-grow">
+                        <div>
+                            <p class="font-semibold text-gray-700">Purpose:</p>
+                            <p class="text-gray-600">${chart.purpose}</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-700">Visual Logic:</p>
+                            <p class="text-gray-600">${chart.visual}</p>
+                        </div>
+                        <div>
+                            <p class="font-semibold text-gray-700">Best Used For:</p>
+                            <p class="text-gray-600 italic">${chart.usage}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Function to render all charts into their respective containers
+        function renderCharts() {
+            const containers = {
+                foundational: document.getElementById('foundational-charts-container'),
+                trends: document.getElementById('trends-charts-container'),
+                comparison: document.getElementById('comparison-charts-container'),
+                relationships: document.getElementById('relationships-charts-container'),
+                geographic: document.getElementById('geographic-charts-container'),
+            };
+
+            chartData.forEach(chart => {
+                if (containers[chart.category]) {
+                    containers[chart.category].innerHTML += createChartCard(chart);
+                }
+            });
+        }
+
+        // Initialize the app on window load
+        window.onload = renderCharts;
+    </script>
+</body>
+</html>
